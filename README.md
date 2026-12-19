@@ -24,7 +24,7 @@ role         ai engineer · sde — both halves, equally
 full-stack   mern · next.js · fastapi — built, deployed, maintained
 ai           rag pipelines · vector search · agent orchestration
 research     multi-agent rl for rag retrieval — nit delhi capstone
-shipping     jobmatch.kpriyam.me · clinicq
+shipping     credresolve · jobmatch.kpriyam.me · clinicq
 open to      sde & ai engineering roles, 2027
 ```
 
@@ -39,6 +39,7 @@ open to      sde & ai engineering roles, 2027
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"/><img src="assets/s03.svg" alt="03 projects"/></picture>
 
 <p align="center">
+<a href="https://credresolve-app.mangofield-cd719088.eastasia.azurecontainerapps.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-credresolve.svg"/><img src="assets/p-credresolve.svg" alt="CredResolve: autonomous AI product and engineering agent, live" width="49%"/></picture></a>
 <a href="https://jobmatch.kpriyam.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-jobmatch.svg"/><img src="assets/p-jobmatch.svg" alt="JobMatch: semantic job matching, live" width="49%"/></picture></a>
 <a href="https://kpriyam.me/research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-marl-maps.svg"/><img src="assets/p-marl-maps.svg" alt="MARL-MAPS: multi-agent RL for RAG, research" width="49%"/></picture></a>
 <a href="https://github.com/KumarPriyam123/Clinic-Automation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-clinicq.svg"/><img src="assets/p-clinicq.svg" alt="ClinicQ: WhatsApp token queue for clinics, deployed" width="49%"/></picture></a>
