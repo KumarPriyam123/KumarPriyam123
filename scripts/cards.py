@@ -115,6 +115,14 @@ def render_stack(theme):
 
 # ----------------------------------------------------------------- projects
 PROJECTS = [
+    dict(slug='credresolve', name='CredResolve', status='LIVE',
+         kicker='AUTONOMOUS AI PRODUCT + ENGINEERING AGENT',
+         desc='Ops teams describe a problem in plain words; the agent asks only '
+              'what it cannot look up, then owns it: bugs end in a tested PR, '
+              'feature asks in an approved PRD and tickets.',
+         signal='23/25 live evals first pass · Gemini, NVIDIA NIM fallback',
+         stack=[('Python', 'python'), ('FastAPI', 'fastapi'),
+                ('Gemini', 'googlegemini'), ('React', 'react'), ('Azure', None)]),
     dict(slug='jobmatch', name='JobMatch', status='LIVE',
          kicker='SEMANTIC JOB MATCHING',
          desc='Upload a resume, get jobs ranked by meaning, not keywords: '
